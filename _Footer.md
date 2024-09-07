@@ -4,6 +4,8 @@ Washington University Robotics Team
 > Managers - Jack Nanez & Daniel Huinda
 > Team Electrical:
 >>    Lead Engineer - Matt Kubas
+
 >>    Power Lead - Alvin Bacani
+
 >>    Members - Ethan Morton, Gabriel Garcia, Lleyton Martin, &  Isaac Fenster
  
